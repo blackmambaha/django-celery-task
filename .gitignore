@@ -1,0 +1,27 @@
+# 虚拟环境
+.venv/
+venv/
+
+# 数据库
+*.sqlite3
+
+# celery 调度文件
+celerybeat-schedule*
+
+# pyc 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Django 日志、本地设置
+*.log
+local_settings.py
+
+# 静态收集、媒体文件
+staticfiles/
+media/
+
+# IDE
+.idea/
+.vscode/

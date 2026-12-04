@@ -17,7 +17,7 @@
 
 ### 2. 克隆项目
 ```bash
-
-cd myview
 git clone https://github.com/blackmambaha/django-celery-task.git
+cd myview
+
 
